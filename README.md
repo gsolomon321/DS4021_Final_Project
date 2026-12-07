@@ -25,11 +25,11 @@ DS4021_Final_Project/
 │   ├── reporting_data.csv      
 │   └── requirements.txt        
 ├── NOTEBOOKS/
-│   ├── 01_descriptive_analysis.ipynb            
-│   ├── Student1_ElasticNet_SVR_AbelAddis.ipynb    
-│   ├── 02_EnsembleMethods_PrishaBahl.ipynb        
-│   ├── Student3_PyTorch_GelilaSolomon.ipynb      
-│   └── <final reporting set evaluation name here>.ipynb         
+│   ├── 01_descriptive_analysis.ipynb
+│   ├── 02_EnsembleMethods_PrishaBahl.ipynb
+|   ├── 03_Final_Reporting-Set_Evaluation.ipynb           
+│   ├── Student1_ElasticNet_SVR_AbelAddis.ipynb  
+│   └── Student3_PyTorch_GelilaSolomon.ipynb    
 └── OUTPUT/                     
 ```
 
