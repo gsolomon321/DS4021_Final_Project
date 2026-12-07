@@ -4,8 +4,10 @@
 
 **Group 3:** Gelila Solomon, Prisha Bahl, Abel Addis
 
-## Repository contents 
-This repository holds a descriptive analysis, which includes exploratory plots and summary statistics. It also contains three individually trained and tuned modeling notebooks: ElasticNet and SVR, Random Forest and Gradient Boosting, and a PyTorch neural network. A final reporting-set evaluation fits the best model on the full training set and tests it on the reporting data. The data are 246 monthly training observations (1983-2008) with 10 numeric predictors and the target `Temp` (temperature anomaly, °C). All models use the same training set and the same 5-fold shuffled cross-validation (`random_state=42`), and are compared on RMSE, MAE, and R².
+## Repository contents
+This repository holds a descriptive analysis (exploratory plots and summary statistics), three individually trained and tuned modeling notebooks (ElasticNet and SVR, Random Forest and Gradient Boosting, and a PyTorch neural network), and a final reporting-set evaluation that fits the best model on the full training set and tests it on the reporting data.
+
+The data are monthly observations from 1983 to 2008 of 10 numeric climate indicators (greenhouse gas concentrations, solar irradiance, aerosols, and El Niño index, among others) and the target `Temp` (global temperature anomaly, °C). `Data/climate_change.csv` is the original full dataset (308 observations). It was randomly split 80/20 (`random_state=42`) into `training_data.csv` (246 rows) and `reporting_data.csv` (62 rows). All models use the same training set and the same 5-fold shuffled cross-validation (`random_state=42`), and are compared on RMSE, MAE, and R².
 
 ## 1. Software and platform
 - **Python:** 3.13
@@ -21,16 +23,19 @@ DS4021_Final_Project/
 ├── README.md
 ├── final_report.pdf
 ├── Data/
-│   ├── training_data.csv        
-│   ├── reporting_data.csv      
-│   └── requirements.txt        
+│   ├── climate_change.csv
+│   ├── reporting_data.csv
+│   ├── requirements.txt
+│   └── training_data.csv       
 ├── NOTEBOOKS/
 │   ├── 01_descriptive_analysis.ipynb
 │   ├── 02_EnsembleMethods_PrishaBahl.ipynb
 |   ├── 03_Final_Reporting-Set_Evaluation.ipynb           
 │   ├── Student1_ElasticNet_SVR_AbelAddis.ipynb  
-│   └── Student3_PyTorch_GelilaSolomon.ipynb    
-└── OUTPUT/                     
+│   └── Student3_PyTorch_GelilaSolomon.ipynb      
+└── OUTPUT/
+    ├── cv_best_ensemble_models.csv
+    └── final_reporting_results.csv                   
 ```
 
 ## 3. Group member responsibilities
